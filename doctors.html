@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Meet the specialist doctors at MediCare Multispeciality Hospital."
+    />
+
+    <title>Our Doctors | MediCare Hospital</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✚</span>
+          <span>
+            MediCare
+            <small>MULTISPECIALITY HOSPITAL</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="departments.html">Departments</a>
+          <a href="doctors.html" class="active">Doctors</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <a href="appointment.html" class="nav-btn">Book Appointment</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- DOCTORS HERO -->
+    <section class="doctors-hero">
+      <div class="container">
+        <span class="doctors-tag">MEET OUR MEDICAL TEAM</span>
+
+        <h1>Experienced Doctors, Compassionate Care</h1>
+
+        <p>
+          Meet our dedicated team of medical professionals committed to
+          providing quality healthcare, expert guidance and personalized
+          attention.
+        </p>
+
+        <div class="doctors-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Our Doctors</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTOR INTRODUCTION -->
+    <section class="doctors-intro section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">OUR SPECIALISTS</span>
+
+          <h2>Meet Our Expert Doctors</h2>
+
+          <p>
+            Find experienced specialists across multiple medical departments to
+            support your healthcare journey.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTOR SEARCH AND FILTER -->
+    <section class="doctor-directory">
+      <div class="container">
+        <div class="doctor-filter-box">
+          <div class="doctor-search">
+            <span>⌕</span>
+            <input
+              type="text"
+              id="doctorSearch"
+              placeholder="Search doctor by name or speciality..."
+            />
+          </div>
+
+          <select id="specialtyFilter" aria-label="Filter by speciality">
+            <option value="all">All Specialities</option>
+            <option value="cardiology">Cardiology</option>
+            <option value="orthopaedics">Orthopaedics</option>
+            <option value="paediatrics">Paediatrics</option>
+            <option value="neurology">Neurology</option>
+            <option value="dermatology">Dermatology</option>
+            <option value="general medicine">General Medicine</option>
+          </select>
+        </div>
+
+        <!-- DOCTOR CARDS -->
+        <div class="doctor-grid" id="doctorGrid">
+          <!-- DOCTOR 1 -->
+          <article
+            class="doctor-card"
+            data-name="aarav sharma"
+            data-specialty="cardiology"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700"
+                alt="Dr. Aarav Sharma"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">CARDIOLOGY</span>
+
+              <h3>Dr. Aarav Sharma</h3>
+
+              <p class="doctor-qualification">MBBS, MD - Cardiology</p>
+
+              <div class="doctor-info">
+                <span>◷ 10+ Years Experience</span>
+                <span>◉ Mon - Fri</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 2 -->
+          <article
+            class="doctor-card"
+            data-name="ananya mehta"
+            data-specialty="orthopaedics"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=700"
+                alt="Dr. Ananya Mehta"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">ORTHOPAEDICS</span>
+
+              <h3>Dr. Ananya Mehta</h3>
+
+              <p class="doctor-qualification">MBBS, MS - Orthopaedics</p>
+
+              <div class="doctor-info">
+                <span>◷ 8+ Years Experience</span>
+                <span>◉ Mon - Sat</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 3 -->
+          <article
+            class="doctor-card"
+            data-name="priya nair"
+            data-specialty="paediatrics"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700"
+                alt="Dr. Priya Nair"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">PAEDIATRICS</span>
+
+              <h3>Dr. Priya Nair</h3>
+
+              <p class="doctor-qualification">MBBS, MD - Paediatrics</p>
+
+              <div class="doctor-info">
+                <span>◷ 7+ Years Experience</span>
+                <span>◉ Mon - Fri</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 4 -->
+          <article
+            class="doctor-card"
+            data-name="rohan kapoor"
+            data-specialty="neurology"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=700"
+                alt="Dr. Rohan Kapoor"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">NEUROLOGY</span>
+
+              <h3>Dr. Rohan Kapoor</h3>
+
+              <p class="doctor-qualification">MBBS, DM - Neurology</p>
+
+              <div class="doctor-info">
+                <span>◷ 12+ Years Experience</span>
+                <span>◉ Tue - Sat</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 5 -->
+          <article
+            class="doctor-card"
+            data-name="isha patel"
+            data-specialty="dermatology"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=700"
+                alt="Dr. Isha Patel"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">DERMATOLOGY</span>
+
+              <h3>Dr. Isha Patel</h3>
+
+              <p class="doctor-qualification">MBBS, MD - Dermatology</p>
+
+              <div class="doctor-info">
+                <span>◷ 6+ Years Experience</span>
+                <span>◉ Mon - Sat</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+
+          <!-- DOCTOR 6 -->
+          <article
+            class="doctor-card"
+            data-name="vishal desai"
+            data-specialty="general medicine"
+          >
+            <div class="doctor-image">
+              <img
+                src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=700"
+                alt="Dr. Vishal Desai"
+              />
+
+              <span class="doctor-available">Available</span>
+            </div>
+
+            <div class="doctor-details">
+              <span class="doctor-specialty">GENERAL MEDICINE</span>
+
+              <h3>Dr. Vishal Desai</h3>
+
+              <p class="doctor-qualification">MBBS, MD - General Medicine</p>
+
+              <div class="doctor-info">
+                <span>◷ 9+ Years Experience</span>
+                <span>◉ Mon - Fri</span>
+              </div>
+
+              <a href="appointment.html" class="doctor-book-btn">
+                Book Appointment →
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="doctor-no-results" id="noDoctors" hidden>
+          No doctors found. Please try another search.
+        </p>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE OUR DOCTORS -->
+    <section class="doctor-why section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">WHY MEDICARE?</span>
+
+          <h2>Healthcare You Can Trust</h2>
+
+          <p>
+            Our approach combines medical expertise with compassion and
+            patient-focused care.
+          </p>
+        </div>
+
+        <div class="doctor-why-grid">
+          <div class="doctor-why-card">
+            <span>✚</span>
+            <h3>Experienced Specialists</h3>
+            <p>Dedicated specialists across multiple medical fields.</p>
+          </div>
+
+          <div class="doctor-why-card">
+            <span>♡</span>
+            <h3>Patient-Centred Care</h3>
+            <p>Personalized attention and compassionate healthcare.</p>
+          </div>
+
+          <div class="doctor-why-card">
+            <span>◷</span>
+            <h3>Easy Appointments</h3>
+            <p>Convenient appointment requests for your consultations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="appointment-cta">
+      <div class="container cta-content">
+        <div>
+          <h2>Looking For The Right Specialist?</h2>
+
+          <p>
+            Take the next step towards better health. Book your consultation
+            with MediCare today.
+          </p>
+        </div>
+
+        <a href="appointment.html" class="btn btn-white">
+          Book Appointment →
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo"> ✚ MediCare </a>
+
+          <p>
+            Providing quality healthcare with compassion, dedication and
+            advanced medical facilities. Your health is our priority.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="departments.html">Departments</a>
+          <a href="doctors.html">Our Doctors</a>
+          <a href="services.html">Services</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>📍 Kalyan, Maharashtra, India</p>
+          <p>☎ +91 98765 43210</p>
+          <p>✉ info@medicarehospital.com</p>
+          <p>◷ Open 24 Hours</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MediCare Multispeciality Hospital. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- DOCTOR SEARCH AND FILTER -->
+    <script>
+      const doctorSearch = document.getElementById("doctorSearch");
+      const specialtyFilter = document.getElementById("specialtyFilter");
+      const doctorCards = document.querySelectorAll(".doctor-card");
+      const noDoctors = document.getElementById("noDoctors");
+
+      function filterDoctors() {
+        const searchValue = doctorSearch.value.toLowerCase().trim();
+        const selectedSpecialty = specialtyFilter.value;
+
+        let visibleCount = 0;
+
+        doctorCards.forEach((card) => {
+          const name = card.dataset.name;
+          const specialty = card.dataset.specialty;
+
+          const matchesSearch =
+            name.includes(searchValue) || specialty.includes(searchValue);
+
+          const matchesSpecialty =
+            selectedSpecialty === "all" || specialty === selectedSpecialty;
+
+          if (matchesSearch && matchesSpecialty) {
+            card.style.display = "block";
+            visibleCount++;
+          } else {
+            card.style.display = "none";
+          }
+        });
+
+        noDoctors.hidden = visibleCount !== 0;
+      }
+
+      doctorSearch.addEventListener("input", filterDoctors);
+      specialtyFilter.addEventListener("change", filterDoctors);
+    </script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Book an appointment at MediCare Multispeciality Hospital."
+    />
+
+    <title>Book Appointment | MediCare Hospital</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">✚</span>
+          <span>
+            MediCare
+            <small>MULTISPECIALITY HOSPITAL</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="departments.html">Departments</a>
+          <a href="doctors.html">Doctors</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <a href="appointment.html" class="nav-btn active">Book Appointment</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <!-- APPOINTMENT HERO -->
+    <section class="appointment-hero">
+      <div class="container">
+        <span class="appointment-tag">BOOK YOUR VISIT</span>
+
+        <h1>Schedule Your Appointment</h1>
+
+        <p>
+          Take the first step towards better health. Fill out the appointment
+          request form and let us know how we can assist you.
+        </p>
+
+        <div class="appointment-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Appointment</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+    <section class="appointment-section">
+      <div class="container appointment-layout">
+        <!-- LEFT INFORMATION -->
+        <div class="appointment-info">
+          <span class="section-tag">YOUR HEALTH MATTERS</span>
+
+          <h2>We're Here To Take Care Of You</h2>
+
+          <p>
+            At MediCare Multispeciality Hospital, we make it easier for you to
+            connect with our medical specialists.
+          </p>
+
+          <div class="appointment-info-card">
+            <span>✚</span>
+
+            <div>
+              <h3>Expert Medical Care</h3>
+              <p>
+                Connect with specialists across multiple medical departments.
+              </p>
+            </div>
+          </div>
+
+          <div class="appointment-info-card">
+            <span>◷</span>
+
+            <div>
+              <h3>Convenient Scheduling</h3>
+              <p>
+                Submit your preferred consultation date through our appointment
+                form.
+              </p>
+            </div>
+          </div>
+
+          <div class="appointment-info-card">
+            <span>♡</span>
+
+            <div>
+              <h3>Patient-Focused Service</h3>
+              <p>We prioritize your comfort, care and healthcare experience.</p>
+            </div>
+          </div>
+
+          <div class="appointment-contact-box">
+            <h3>Need Assistance?</h3>
+
+            <p>Call us for general enquiries.</p>
+
+            <a href="tel:+919876543210"> +91 98765 43210 </a>
+          </div>
+        </div>
+
+        <!-- APPOINTMENT FORM -->
+        <div class="appointment-form-card">
+          <div class="appointment-form-heading">
+            <span class="section-tag">BOOK AN APPOINTMENT</span>
+
+            <h2>Appointment Request Form</h2>
+
+            <p>Please fill in all required details.</p>
+          </div>
+
+          <form id="appointmentForm" novalidate>
+            <!-- PATIENT NAME -->
+            <div class="form-group">
+              <label for="patientName"> Patient Name <span>*</span> </label>
+
+              <input
+                type="text"
+                id="patientName"
+                name="patientName"
+                placeholder="Enter your full name"
+                required
+              />
+
+              <small class="form-error" id="nameError"></small>
+            </div>
+
+            <!-- PHONE AND EMAIL -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patientPhone"> Phone Number <span>*</span> </label>
+
+                <input
+                  type="tel"
+                  id="patientPhone"
+                  name="patientPhone"
+                  placeholder="Enter 10-digit number"
+                  maxlength="10"
+                  inputmode="numeric"
+                  required
+                />
+
+                <small class="form-error" id="phoneError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="patientEmail"> Email Address <span>*</span> </label>
+
+                <input
+                  type="email"
+                  id="patientEmail"
+                  name="patientEmail"
+                  placeholder="Enter your email"
+                  required
+                />
+
+                <small class="form-error" id="emailError"></small>
+              </div>
+            </div>
+
+            <!-- DEPARTMENT -->
+            <div class="form-group">
+              <label for="department"> Select Department <span>*</span> </label>
+
+              <select id="department" name="department" required>
+                <option value="">Choose a department</option>
+
+                <option value="Cardiology">Cardiology</option>
+
+                <option value="Orthopaedics">Orthopaedics</option>
+
+                <option value="Paediatrics">Paediatrics</option>
+
+                <option value="Neurology">Neurology</option>
+
+                <option value="Dermatology">Dermatology</option>
+
+                <option value="General Medicine">General Medicine</option>
+              </select>
+
+              <small class="form-error" id="departmentError"></small>
+            </div>
+
+            <!-- DATE -->
+            <div class="form-group">
+              <label for="appointmentDate">
+                Preferred Date <span>*</span>
+              </label>
+
+              <input
+                type="date"
+                id="appointmentDate"
+                name="appointmentDate"
+                required
+              />
+
+              <small class="form-error" id="dateError"></small>
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="form-group">
+              <label for="patientMessage"> Message </label>
+
+              <textarea
+                id="patientMessage"
+                name="patientMessage"
+                rows="4"
+                placeholder="Write your message or reason for consultation..."
+              ></textarea>
+            </div>
+
+            <!-- SUBMIT -->
+            <button type="submit" class="appointment-submit-btn">
+              Submit Appointment →
+            </button>
+
+            <!-- SUCCESS MESSAGE -->
+            <div
+              id="appointmentSuccess"
+              class="appointment-success"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              <span>✓</span>
+
+              <div>
+                <h3>Request Submitted Successfully!</h3>
+
+                <p>
+                  Your demo appointment request has been validated successfully.
+                </p>
+              </div>
+            </div>
+
+            <p class="form-note">* Required fields.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo"> ✚ MediCare </a>
+
+          <p>
+            Providing quality healthcare with compassion, dedication and
+            advanced medical facilities. Your health is our priority.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="departments.html">Departments</a>
+          <a href="doctors.html">Our Doctors</a>
+          <a href="services.html">Services</a>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+
+          <p>📍 Kalyan, Maharashtra, India</p>
+          <p>☎ +91 98765 43210</p>
+          <p>✉ info@medicarehospital.com</p>
+          <p>◷ Open 24 Hours</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MediCare Multispeciality Hospital. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT VALIDATION -->
+    <script>
+      const appointmentForm = document.getElementById("appointmentForm");
+
+      const appointmentDate = document.getElementById("appointmentDate");
+
+      const today = new Date();
+
+      const localToday =
+        today.getFullYear() +
+        "-" +
+        String(today.getMonth() + 1).padStart(2, "0") +
+        "-" +
+        String(today.getDate()).padStart(2, "0");
+
+      appointmentDate.min = localToday;
+
+      // SHOW ERROR MESSAGE
+      function showError(id, message) {
+        document.getElementById(id).textContent = message;
+      }
+
+      // CLEAR ALL ERRORS
+      function clearErrors() {
+        document
+          .querySelectorAll(".form-error")
+          .forEach((error) => (error.textContent = ""));
+
+        document.getElementById("appointmentSuccess").hidden = true;
+      }
+
+      // FORM SUBMISSION
+      appointmentForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        clearErrors();
+
+        let isValid = true;
+
+        // NAME VALIDATION
+        const name = document.getElementById("patientName").value.trim();
+
+        if (name.length < 3) {
+          showError(
+            "nameError",
+            "Please enter a name with at least 3 characters."
+          );
+
+          isValid = false;
+        }
+
+        // PHONE VALIDATION
+        const phone = document.getElementById("patientPhone").value.trim();
+
+        if (!/^[0-9]{10}$/.test(phone)) {
+          showError(
+            "phoneError",
+            "Please enter a valid 10-digit phone number."
+          );
+
+          isValid = false;
+        }
+
+        // EMAIL VALIDATION
+        const email = document.getElementById("patientEmail").value.trim();
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+        if (!emailPattern.test(email)) {
+          showError("emailError", "Please enter a valid email address.");
+
+          isValid = false;
+        }
+
+        // DEPARTMENT VALIDATION
+        const department = document.getElementById("department").value;
+
+        if (department === "") {
+          showError("departmentError", "Please select a department.");
+
+          isValid = false;
+        }
+
+        // DATE VALIDATION
+        const selectedDate = appointmentDate.value;
+
+        if (selectedDate === "" || selectedDate < localToday) {
+          showError("dateError", "Please select today or a future date.");
+
+          isValid = false;
+        }
+
+        // SUCCESS
+        if (isValid) {
+          document.getElementById("appointmentSuccess").hidden = false;
+
+          appointmentForm.reset();
+
+          appointmentDate.min = localToday;
+
+          document.getElementById("appointmentSuccess").scrollIntoView({
+            behavior: "smooth",
+            block: "center",
+          });
+        }
+      });
+
+      // ALLOW ONLY NUMBERS IN PHONE FIELD
+      document
+        .getElementById("patientPhone")
+        .addEventListener("input", function () {
+          this.value = this.value.replace(/[^0-9]/g, "").slice(0, 10);
+        });
+    </script>
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
